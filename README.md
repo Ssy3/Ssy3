@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Ssy3 — Builder · AI · Hardware · Web · Apple" />
+  <img src="assets/header.svg" width="100%" alt="Salman — Builder · AI · Hardware · Web · Apple" />
 </p>
 
 <div dir="rtl" align="right">
